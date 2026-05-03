@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.so
+
+.ipynb_checkpoints/
+notebooks/catboost_info/
+notebooks/2조(두쫀코)예측모델 미니 프로젝트제출_260223.ipynb
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.venv/
+venv/
+env/
+
+submission/*.csv
+!submission/.gitkeep
+data/processed/*.npy
+data/processed/*.cbm
+!data/processed/.gitkeep
+
+*.log
