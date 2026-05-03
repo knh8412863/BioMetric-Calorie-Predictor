@@ -14,10 +14,12 @@ notebooks/2조(두쫀코)예측모델 미니 프로젝트제출_260223.ipynb
 venv/
 env/
 
-submission/*.csv
-!submission/.gitkeep
-data/processed/*.npy
-data/processed/*.cbm
+# Raw competition data and generated artifacts
+data/*.csv
+data/processed/*
 !data/processed/.gitkeep
+
+submission/*
+!submission/.gitkeep
 
 *.log
